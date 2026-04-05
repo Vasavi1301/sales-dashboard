@@ -30,6 +30,7 @@ streamlit run app.py
 
 ## 📸 Output
 
+![App Screenshot]("https://github.com/user-attachments/assets/42709c7c-c112-49ec-9480-23dd68ce6288")
 
 ---
 
